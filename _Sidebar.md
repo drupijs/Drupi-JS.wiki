@@ -5,4 +5,4 @@
 # Getting Started
 [Global Variables](Global-Variables)
 
-[Creating An Simple Command](Creating-an-simple-command)
+[Creating A Simple Command](Creating-a-simple-command)
