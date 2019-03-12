@@ -8,7 +8,7 @@ Here you can see an example on how to create an simple command that sends an lov
 //3rd argument: function name
 manager.createCommand("love", "get a lovely message", "loveCommand");
 
-//Making 
+//Making an simple function that will be executed when the player uses the command love
 function loveCommand(sender, args){
     //Getting player instead of sender object.
     var player = cast.asPlayer(sender);
