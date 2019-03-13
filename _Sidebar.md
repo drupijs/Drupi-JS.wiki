@@ -14,3 +14,5 @@
 [Creating A Config](Creating-A-Config)
 
 [Creating Scoreboards](Creating-Scoreboards)
+
+[Using a database](Using-a-database)
