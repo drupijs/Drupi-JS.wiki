@@ -4,3 +4,4 @@ Get started:
 * [Global variables](Global-Variables)
 * [Creating a simple command](Creating-a-simple-command)
 * [Listening For Events](Listening-For-Events)
+* [Creating Basic Tasks[(Creating-Basic-Tasks)
