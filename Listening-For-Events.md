@@ -1,4 +1,5 @@
-//Function name needs to be the same as the original Java event
+Here we will create a simple event that listens for when a player joins and welcomes them
+The function name corresponds to the original java event name.
 ```javascript
 function PlayerJoinEvent(event){
     //Here we get our player from the event
