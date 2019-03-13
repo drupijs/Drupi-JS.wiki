@@ -16,3 +16,5 @@
 [Creating Scoreboards](Creating-Scoreboards)
 
 [Using a database](Using-a-database)
+
+[PlaceholderAPI Basics](PlaceholderAPI-Basics)
