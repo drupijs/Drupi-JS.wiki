@@ -12,4 +12,5 @@
 [Creating Basic Tasks](Creating-Basic-Tasks)
 
 [Creating A Config](Creating-A-Config)
+
 [Creating Scoreboards](Creating-Scoreboards)
