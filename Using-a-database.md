@@ -1,5 +1,5 @@
 Simple example on how to use a database
-** Note ** Currently we only support [MongoDB](https://www.mongodb.com/)
+**NOTE** Currently we only support [MongoDB](https://www.mongodb.com/)
 ```javascript
 function PlayerJoinEvent(event){
     var player = event.getPlayer();
