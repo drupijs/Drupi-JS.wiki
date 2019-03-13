@@ -1,0 +1,28 @@
+Config types:
+-1. DETECT
+0. CNF / PROPERTIES
+1. JSON
+2. YAML
+5. ENUM / ENUMERATION
+
+```javascript
+//Specifying our config file
+var configFile = manager.getFile("testFile.yml", "testFolder");
+//Selecting a config type
+var configType = 2;
+//Loading our config
+var config = manager.createConfig(configFile, configType);
+
+//Here we check if our config includes a prefix
+if(conf.exists("prefix"){
+    //Saves our config prefix as a variable
+    var prefix = cast.asString(conf.get("prefix"));
+    //...
+} else {
+    //Our config does not contain a prefix, so we set one.
+    config.set("prefix", "TestConfigPrefix");
+    //Saving our config, with our edited one.
+    config.save();
+
+}
+```
