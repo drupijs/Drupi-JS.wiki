@@ -1,11 +1,17 @@
 Here we create a simple config that checks if it contains a prefix and then loads it, else it creates one.
 
 Config types:
+
 -1 DETECT
+
 0 CNF / PROPERTIES
+
 1 JSON
+
 2 YAML
+
 5 ENUM / ENUMERATION
+
 
 ```javascript
 //Specifying our config file
