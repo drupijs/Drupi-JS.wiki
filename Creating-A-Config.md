@@ -27,7 +27,7 @@ var config = manager.createConfig(configFile, configType);
 //Here we check if our config includes a prefix
 if(config.exists("prefix")){
     //Saves our config prefix as a variable
-    var prefix = cast.asString(conf.get("prefix"));
+    var prefix = cast.asString(config.get("prefix"));
     //...
 } else {
     //Our config does not contain a prefix, so we set one.
