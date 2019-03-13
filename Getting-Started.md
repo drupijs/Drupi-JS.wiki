@@ -3,3 +3,4 @@ Here you can find some basic information about how Drupi functions and some exam
 Get started:
 * [Global variables](Global-Variables)
 * [Creating a simple command](Creating-a-simple-command)
+* [Listening For Events](Listening-For-Events)
