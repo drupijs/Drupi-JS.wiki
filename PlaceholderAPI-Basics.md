@@ -21,6 +21,7 @@ function onPlaceholderRequest(event){
         event.getIdentifier();
         event.getPrefix();
         event.getResult();
+        event.setResult();
     */
     //If the placeholder is %drupi_test%
     if(event.getIdentifier() == "test"){
