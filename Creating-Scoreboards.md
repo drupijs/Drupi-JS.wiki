@@ -1,5 +1,6 @@
 Here we have an example that will give all players a scoreboard and update it with a player counter
-
+**Note**
+Java and bedrock sorts scoreboard lines differently 
 ```javascript
 function PlayerJoinEvent(event){
     var player = event.getPlayer();
