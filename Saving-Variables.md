@@ -5,7 +5,7 @@ Here we have a simple example on how to save variables without the need of a con
 variable.set("ourKey", "Our text that we want to save");
 
 //Getting an string
-var ourText = variable.get("ourKey);
+var ourText = variable.get("ourKey");
 
 //Checking if our variable exists, returns a boolean.
 variable.exist("ourKey");
