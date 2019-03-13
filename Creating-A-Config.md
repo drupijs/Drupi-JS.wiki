@@ -18,7 +18,7 @@ You can only choose config type on bedrock edition! Java edition will automaticl
 
 ```javascript
 //Specifying our config file
-var configFile = manager.getFile("testFile.yml", "testFolder");
+var configFile = manager.getFile("testFolder", "testFile.yml");
 //Selecting a config type
 var configType = 2;
 //Loading our config
