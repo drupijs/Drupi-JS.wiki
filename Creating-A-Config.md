@@ -12,6 +12,9 @@ Config types:
 
 5 ENUM / ENUMERATION
 
+**IMPORTANT**
+
+You can only choose config type on bedrock edition! Java edition will automaticly be YAML
 
 ```javascript
 //Specifying our config file
