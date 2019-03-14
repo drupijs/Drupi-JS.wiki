@@ -9,7 +9,7 @@ For this feature, you need to have [PlaceholderAPI](https://www.spigotmc.org/res
 function PlayerJoinEvent(event){
     var player = event.getPlayer();
     //Setting a text to use other placeholders from placeholderapi
-    var text = placeholderapi.setPlaceholders(player, "Balance: %vault_eco_balance% - Example Drupi placeholder: %drupi_test%");
+    var text = placeholderapi.translateString(player, "Balance: %vault_eco_balance% - Example Drupi placeholder: %drupi_test%");
     player.sendMessage(text);
 }
 
