@@ -10,4 +10,6 @@ var cast; return CastManager class, Using to cast objects to players, string etc
 var logger; return Console Logger Input
 var variable; return variableManager class, Using to store informations
 var players; return All Online Players //Number
+var scoreboard; return ScoreboardManager class, Used to create scoreboards.
+var database; return DatabaseManager class, Used to connect to a database.
 ```
