@@ -4,6 +4,22 @@ Due to Java Edition doesn't support forms :/
 
 Here we have some basic examples on how to use the different types of forms
 
+**Supported Elements:**
+* newButton(String text) - ElementButton
+* newElementButtonImageData(String url) - ElementButtonImageData
+* newSlider(String text, int min, int max, int step, int defaultValue) - ElementSlider
+* newInput(String text, String placeholder, String defaultText) - ElementInput
+* newLabel(String text) - ElementLabel
+* newStringList() - ArrayList
+* newDropdown(String text, List<String> options, int defaultOption) - ElementDropdown
+* newStepSlider(String text, List<String> steps, int defaultValue) - ElementStepSlider
+* newToggle(String text, boolean defaultValue) - ElementToggle
+
+**Forms Supported:**
+* newSimpleForm(String title, String description) - (FormWindowSimple)
+* newCustomForm(String title) - (FormWindowCustom)
+* newModalForm(String title, String content, String trueText, String falseText) - (FormWindowModal)
+
 ```javascript
 manager.createCommand("servers", "Server list", "serversCommand");
 
