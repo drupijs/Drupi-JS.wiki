@@ -18,3 +18,4 @@
 [Using a database](Using-a-database)
 
 [PlaceholderAPI Basics](PlaceholderAPI-Basics)
+[Basic Forms](Basic-Forms)
