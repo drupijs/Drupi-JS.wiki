@@ -43,7 +43,7 @@ function PlayerJoinEvent(event){
     var player = event.getPlayer();
 
     //Setting an player based static placeholder
-    placeholderapi.setPlayerPlaceholder("drupiTestPlayer", "Hello " + player.getName() + "!");
+    placeholderapi.setPlayerPlaceholder("drupiTestPlayer", "Hello " + player.getName() + "!", player);
 
     //Setting a text to use other placeholders from placeholderapi
     var text = placeholderapi.translateString(player, "Balance: %vault_eco_balance% - Drupi placeholder (Static): %drupiTest% - Player based Drupi placeholder: %drupiTestPlayer%");
