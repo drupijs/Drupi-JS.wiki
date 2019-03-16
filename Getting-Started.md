@@ -9,4 +9,4 @@ Get started:
 * [Creating Scoreboards](Creating-Scoreboards)
 * [Using a database](Using-a-database)
 * [PlaceholderAPI Basics](PlaceholderAPI-Basics)
-* [Basic Forms](Basic-Forms)
+* [Basic Forms](Basic-Forms) _Bedrock edition only_
