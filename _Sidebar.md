@@ -20,3 +20,5 @@
 [PlaceholderAPI Basics](PlaceholderAPI-Basics)
 
 [Basic Forms](Basic-Forms)
+
+[SimpleVirtual Inventory](Simple-Virtual-Inventory)
