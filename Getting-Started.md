@@ -12,4 +12,4 @@ Get started:
 * [Basic Forms](Basic-Forms) _Bedrock edition only_
 * [SimpleVirtual Inventory](Simple-Virtual-Inventory) _Java edition only_
 
-* [Manage player balance (Vault)](Manage-player-balance-(Vault)) _Java edition_
+* [Manage player balance (Vault)](Manage-player-balance-(Vault)) _Java edition only_
