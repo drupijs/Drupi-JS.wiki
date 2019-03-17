@@ -10,3 +10,4 @@ Get started:
 * [Using a database](Using-a-database)
 * [PlaceholderAPI Basics](PlaceholderAPI-Basics)
 * [Basic Forms](Basic-Forms) _Bedrock edition only_
+* [SimpleVirtual Inventory](Simple-Virtual-Inventory) _Java edition only_
