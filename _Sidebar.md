@@ -22,3 +22,5 @@
 [Basic Forms](Basic-Forms)
 
 [SimpleVirtual Inventory](Simple-Virtual-Inventory)
+
+[Manage player balance (Vault)](Manage-player-balance-(Vault))
