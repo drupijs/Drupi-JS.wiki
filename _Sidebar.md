@@ -11,6 +11,8 @@
 
 [Creating Basic Tasks](Creating-Basic-Tasks)
 
+[Saving Variables](Saving-Variables)
+
 [Creating A Config](Creating-A-Config)
 
 [Creating Scoreboards](Creating-Scoreboards)
