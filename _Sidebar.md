@@ -26,3 +26,6 @@
 [SimpleVirtual Inventory](Simple-Virtual-Inventory)
 
 [Manage player balance (Vault)](Manage-player-balance-(Vault))
+
+# Drupi Addon API
+[Register your addon](addon-register)
