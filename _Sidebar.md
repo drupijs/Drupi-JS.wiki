@@ -28,4 +28,4 @@
 [Manage player balance (Vault)](Manage-player-balance-(Vault))
 
 # Drupi Addon API
-[Register your addon](addon-register)
+[Creating an Drupi Addon](Creating-an-addon-for-Drupi)
