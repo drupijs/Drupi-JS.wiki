@@ -13,5 +13,4 @@ var players; return All Online Players //Number
 var scoreboard; return ScoreboardManager class, Used to create scoreboards.
 var database; return DatabaseManager class, Used to connect to a database.
 var placeholderapi; return PlaceholderAPIHook class, Used to interact with placeholder api.
-var vault; return vaultAPIHook class, used to interact with vault
 ```
