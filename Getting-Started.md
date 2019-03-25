@@ -13,3 +13,5 @@ Get started:
 * [SimpleVirtual Inventory](Simple-Virtual-Inventory) _Java edition only_
 
 * [Manage player balance (Vault)](Manage-player-balance-(Vault)) _Java edition only_
+
+* [ActionBars and Titles](ActionBars-and-Titles)
