@@ -14,4 +14,4 @@ Get started:
 
 * [Manage player balance (Vault)](Manage-player-balance-(Vault)) _Java edition only_
 
-* [ActionBars and Titles](ActionBars-and-Titles)
+* [ActionBars and Titles](ActionBars-and-Titles) _Java edition only_
