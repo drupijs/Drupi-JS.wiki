@@ -27,5 +27,7 @@
 
 [Manage player balance (Vault)](Manage-player-balance-(Vault))
 
+[ActionBars and Titles](ActionBars-and-Titles)
+
 # Drupi Addon API
 [Creating an Drupi Addon](Creating-an-addon-for-Drupi)
