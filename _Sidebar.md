@@ -31,5 +31,7 @@
 
 [Using colors](Using-colors)
 
+[Server TPS and CPU usage](Server-TPS-and-CPU-usage)
+
 # Drupi Addon API
 [Creating an Drupi Addon](Creating-an-addon-for-Drupi)
