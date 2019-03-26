@@ -17,3 +17,5 @@ Get started:
 * [ActionBars and Titles](ActionBars-and-Titles) _Java edition only_
 
 * [Using colors](Using-colors) _Java edition only_
+
+* [Server TPS and CPU usage](Server-TPS-and-CPU-usage) _Java edition only_
