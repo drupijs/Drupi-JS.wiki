@@ -29,5 +29,7 @@
 
 [ActionBars and Titles](ActionBars-and-Titles)
 
+[Using colors](Using-colors)
+
 # Drupi Addon API
 [Creating an Drupi Addon](Creating-an-addon-for-Drupi)
