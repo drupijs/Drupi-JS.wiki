@@ -33,5 +33,7 @@
 
 [Server TPS and CPU usage](Server-TPS-and-CPU-usage)
 
+[Making HTTP Requests](Making-HTTP-Requests)
+
 # Drupi Addon API
 [Creating an Drupi Addon](Creating-an-addon-for-Drupi)
