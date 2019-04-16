@@ -19,3 +19,5 @@ Get started:
 * [Using colors](Using-colors) _Java edition only_
 
 * [Server TPS and CPU usage](Server-TPS-and-CPU-usage) _Java edition only_
+
+* [Making HTTP Requests](Making-HTTP-Requests)
