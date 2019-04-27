@@ -9,7 +9,7 @@ var http; return httpManager class, Using to make outgoing requests through the 
 var cast; return CastManager class, Using to cast objects to players, string etc.
 var logger; return Console Logger Input
 var variable; return variableManager class, Using to store informations
-//deprecated var players; return All Online Players use manager.getPlayers() //int  
+//deprecated (var players;) use manager.getPlayers() //int  
 var scoreboard; return ScoreboardManager class, Used to create scoreboards.
 var database; return DatabaseManager class, Used to connect to a database.
 var placeholderapi; return PlaceholderAPIHook class, Used to interact with placeholder api.
