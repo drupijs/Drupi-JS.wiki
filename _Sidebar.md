@@ -35,5 +35,7 @@
 
 [Making HTTP Requests](Making-HTTP-Requests)
 
+[Holograms](Holograms)
+
 # Drupi Addon API
 [Creating an Drupi Addon](Creating-an-addon-for-Drupi)
