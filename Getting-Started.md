@@ -21,3 +21,5 @@ Get started:
 * [Server TPS and CPU usage](Server-TPS-and-CPU-usage) _Java edition only_
 
 * [Making HTTP Requests](Making-HTTP-Requests)
+
+* [Holograms](Holograms)
