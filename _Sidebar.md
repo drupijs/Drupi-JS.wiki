@@ -36,6 +36,6 @@
 [Making HTTP Requests](Making-HTTP-Requests)
 
 [Holograms](Holograms)
-
+[Using Socket.io](Using-Socket.io)
 # Drupi Addon API
 [Creating an Drupi Addon](Creating-an-addon-for-Drupi)
