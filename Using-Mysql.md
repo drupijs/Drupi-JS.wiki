@@ -9,9 +9,9 @@ var getConnection = function() {
     var properties = new Properties();
     var conn = null;
     try {
-        properties.setProperty("user", "1_14");
-        properties.setProperty("password", "YA0bAgmav0");
-        conn = driver.connect("jdbc:mysql://88.99.151.100:3306/1_14", properties);
+        properties.setProperty("user", "username");
+        properties.setProperty("password", "password");
+        conn = driver.connect("jdbc:mysql://ip:port/db name here", properties);
         return conn;
     } finally {
     }
@@ -25,7 +25,7 @@ function runQuery(conA, query) {
         var resultSet = stmt.executeQuery();
         print("      --------------------------- ");
         while (resultSet.next()) {
-           print("\t" + resultSet.getInt("id") + " - "+ resultSet.getString("navn"))
+           print("\t" + resultSet.getInt("id") + " - "+ resultSet.getString("name"))
         }
         print("      --------------------------- ");
          
