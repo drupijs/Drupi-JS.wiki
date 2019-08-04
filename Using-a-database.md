@@ -1,6 +1,8 @@
 Simple example on how to use a database
 
-**NOTE** We currently only support [MongoDB](https://www.mongodb.com/)
+**NOTE** We currently only support [MongoDB](https://www.mongodb.com/) & [MYSQL](https://www.mysql.com/)
+
+MongoDB Example
 ```javascript
 function PlayerJoinEvent(event){
     var player = event.getPlayer();
@@ -31,3 +33,6 @@ function PlayerJoinEvent(event){
     player.sendMessage("rank: " + rank);
 }
 ```
+
+MySQL Example
+[Click Here](https://github.com/drupijs/Drupi-JS/wiki/Using-Mysql)
