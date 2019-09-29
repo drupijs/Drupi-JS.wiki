@@ -34,7 +34,7 @@ function InventoryClickEvent(event){
     //Getting event inventory name
     var invName = event.getInventory().getName(); //For 1.8-1.12
     var invName = event.getView().getTitle(); //For 1.13+
-    //Seing if its our virtual inventory named "Test!"
+    //Checking if its our virtual inventory named "Test!"
     if(invName == "Test!"){
         //Cancelling the event so the player cant take any items etc
         event.setCancelled(true);
