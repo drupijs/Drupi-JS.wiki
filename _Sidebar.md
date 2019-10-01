@@ -39,5 +39,7 @@
 
 [Using Socket.io](Using-Socket.io)
 
+[Using LabyMod API](LabyMod-API)
+
 # Drupi Addon API
 [Creating an Drupi Addon](Creating-an-addon-for-Drupi)
