@@ -41,5 +41,7 @@
 
 [Using LabyMod API](LabyMod-API)
 
+[Evaluate code](Evaluate-code)
+
 # Drupi Addon API
 [Creating an Drupi Addon](Creating-an-addon-for-Drupi)
