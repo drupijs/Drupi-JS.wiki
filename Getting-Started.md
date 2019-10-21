@@ -27,3 +27,9 @@ Get started:
 * [Making HTTP Requests](Making-HTTP-Requests)
 
 * [Holograms](Holograms)
+
+* [Using Socket.io](Using-Socket.io)
+
+* [Using LabyMod API](LabyMod-API)
+
+* [Evaluate code](Evaluate-code)
