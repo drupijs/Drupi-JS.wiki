@@ -1,6 +1,6 @@
 Simple example on how to use a database
 
-**NOTE** We currently only support [MongoDB](https://www.mongodb.com/) & [MYSQL](https://www.mysql.com/)
+**NOTE** We currently only support [MongoDB](https://www.mongodb.com/) & [MYSQL (DRIVER)](https://www.mysql.com/)
 
 MongoDB Example
 ```javascript
